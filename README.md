@@ -1,10 +1,10 @@
-
 ## 开源协议
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
 
 zTranslate遵守Apache2.0协议
 
+---
 
 ## 介绍
 
@@ -28,6 +28,7 @@ zTranslate遵守Apache2.0协议
 
 完整的zDB远程更新系统，对百度翻译质量不满意，可以自行修改，支持一键存储和提取
 
+---
 
 ## c++/c/pascal工程已经全部测试完成
 
@@ -45,7 +46,7 @@ c#工程尚未测试
 
 java工程尚未支持
 
-
+---
 
 ## 编译
 
@@ -59,7 +60,7 @@ java工程尚未支持
 已经编好的可执行文件包
  https://github.com/PassByYou888/zTranslate/releases
 
-
+---
 
 ## 使用
 
@@ -71,24 +72,7 @@ java工程尚未支持
 
 [校对编辑环境中的Origin Filter和Translateion Filter匹配用法](https://github.com/PassByYou888/zTranslate/blob/master/Document/%E6%A0%A1%E5%AF%B9%E7%BC%96%E8%BE%91%E7%8E%AF%E5%A2%83%E4%B8%AD%E7%9A%84Origin%20Filter%E5%92%8CTranslateion%20Filter%E5%8C%B9%E9%85%8D%E7%94%A8%E6%B3%95.pdf)
 
-
-- ** DFM/FMX格式翻译支持 **
-
-![3](https://github.com/PassByYou888/zTranslate/raw/master/3.JPG)
-
-
-- ** DFM/FMX格式校对工作 **
-
-![2](https://github.com/PassByYou888/zTranslate/raw/master/2.JPG)
-
-
-- ** c/shaer/cpp/c#支持 **
-![4](https://github.com/PassByYou888/zTranslate/raw/master/4.JPG)
-
-- ** 关于 **
-
-![1](https://github.com/PassByYou888/zTranslate/raw/master/1.jpg)
-
+---
 
 ## 更新说明
 
@@ -155,12 +139,21 @@ by.qq600585
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[ZServer4D](https://github.com/PassByYou888/ZServer4D)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
 
 - AI 体系（S17）
 - 工具链与发布工具体系（S20）
+
+---
 
 ## 代码量统计
 
@@ -183,3 +176,30 @@ by.qq600585
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥7.61（$1.07）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥16.37（$2.31）
 - GPT（GPT-6.2 Sol）：约 ¥16.37（$2.31）
+
+---
+
+## 运行截图
+
+- ** DFM/FMX格式翻译支持 **
+
+![3](https://github.com/PassByYou888/zTranslate/raw/master/3.JPG)
+
+
+- ** DFM/FMX格式校对工作 **
+
+![2](https://github.com/PassByYou888/zTranslate/raw/master/2.JPG)
+
+
+- ** c/shaer/cpp/c#支持 **
+![4](https://github.com/PassByYou888/zTranslate/raw/master/4.JPG)
+
+- ** 关于 **
+
+![1](https://github.com/PassByYou888/zTranslate/raw/master/1.jpg)
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
